@@ -1,2 +1,21 @@
 client
 unit_tests
+
+# Generated documentation
+/docs/
+/doxygen-warnings.log
+
+# Build artifacts
+/client
+/unit_tests
+
+# Acceptance testing artifacts
+/acceptance/*.log
+/acceptance/*.conf
+/acceptance/*.txt
+/acceptance/run.*/
+
+# Reports
+*.pdf
+*.docx
+*.zip

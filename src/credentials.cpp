@@ -1,3 +1,8 @@
+/**
+ * @file credentials.cpp
+ * @brief Чтение учетных данных из текстового файла.
+ */
+
 #include "credentials.h"
 
 #include "errors.h"

@@ -1,3 +1,8 @@
+/**
+ * @file data_reader.cpp
+ * @brief Чтение и проверка входных векторов.
+ */
+
 #include "data_reader.h"
 
 #include "errors.h"

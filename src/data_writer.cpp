@@ -1,3 +1,8 @@
+/**
+ * @file data_writer.cpp
+ * @brief Запись результатов в текстовый файл.
+ */
+
 #include "data_writer.h"
 
 #include "errors.h"

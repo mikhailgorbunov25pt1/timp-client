@@ -1,3 +1,8 @@
+/**
+ * @file user_interface.cpp
+ * @brief Разбор параметров и управление работой клиента.
+ */
+
 #include "user_interface.h"
 
 #include "communicator.h"
@@ -14,6 +19,12 @@ namespace po = boost::program_options;
 
 namespace {
 
+/**
+ * @brief Заменяет начальное ~/ путем к домашнему каталогу.
+ * @param path Исходный путь.
+ * @return Преобразованный путь.
+ * @throws InterfaceError Переменная HOME не установлена.
+ */
 std::string expandHome(const std::string& path)
 {
     if (path.compare(0, 2, "~/") != 0)

@@ -1,3 +1,8 @@
+/**
+ * @file communicator.cpp
+ * @brief Реализация TCP-обмена и аутентификации SHA-224.
+ */
+
 #include "communicator.h"
 
 #include "errors.h"
@@ -19,8 +24,15 @@
 
 namespace {
 
+/**
+ * @brief Тайм-аут приема данных, равный 30 секундам.
+ */
 const timeval receiveTimeout{30, 0};
 
+/**
+ * @brief Получает описание текущей системной ошибки.
+ * @return Текст ошибки, соответствующий errno.
+ */
 std::string systemError()
 {
     return std::strerror(errno);

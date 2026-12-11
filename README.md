@@ -27,3 +27,22 @@ make
 ```
 make test
 ```
+
+## Документирование
+
+Генерация документации:
+
+    doxygen Doxyfile
+    make -C docs/latex
+
+HTML: docs/html/index.html
+PDF: docs/latex/refman.pdf
+
+## Приемочное тестирование
+
+После запуска тестового сервера с параметрами
+uint16_t, SHA224 и клиентской солью:
+
+    bash acceptance/acceptance.sh
+
+Результаты сохраняются в acceptance/acceptance.log.
